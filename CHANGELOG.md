@@ -15,6 +15,10 @@ Contributors: add user-facing changes under **[Unreleased]** in your PR to `deve
 
 - **Expo EAS Update source maps page** (/error-tracking/react-native/expo-source-maps): shorter `<title>` without the brand suffix (78 → 58 chars), rewritten meta description, FAQPage JSON-LD generated from the same FAQ data as the visible FAQ (5 questions), and the EAS Observe comparison updated with Expo's documented source-map uploads for EAS Build (`uploadSourceMaps: true`, EAS CLI ≥ 22.0.0) and EAS Update (`eas update --upload-source-maps`, EAS CLI ≥ 24.9.0). "Last updated" 2026-12. ([#1055](https://github.com/Telemetry-Tracker/telemetry-tracker/issues/1055))
 
+### Fixed
+
+- **Dashboard time range picker** now gives the custom relative time input an accessible name and tells screen readers which preset is selected. ([#374](https://github.com/Telemetry-Tracker/telemetry-tracker/issues/374))
+
 ---
 
 ## [1.22.42] - 2026-12-11

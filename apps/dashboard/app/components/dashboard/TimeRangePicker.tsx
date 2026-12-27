@@ -192,6 +192,7 @@ export function TimeRangePicker({
             <Search className="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
             <input
               ref={inputRef}
+              aria-label="Custom relative time range"
               value={customInput}
               onChange={(e) => setCustomInput(e.target.value)}
               onKeyDown={onCustomKeyDown}
@@ -226,6 +227,7 @@ export function TimeRangePicker({
                 <li key={preset.key}>
                   <button
                     type="button"
+                    aria-pressed={selected}
                     className={`flex w-full items-center gap-2 rounded-md px-2.5 py-1.5 text-left text-sm transition-colors ${optionClass(selected)}`}
                     onClick={() => {
                       applyPreset(preset.key);
